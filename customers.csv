@@ -1,0 +1,51 @@
+customer_id,name,age,email,city,join_date
+C001,James Smith,34,james.smith1@example.com,New York,2020-01-15
+C002,Mary Johnson,28,mary.johnson2@example.com,Los Angeles,2020-02-20
+C003,Robert Williams,45,robert.williams3@example.com,Chicago,2020-03-05
+C004,Patricia Brown,52,patricia.brown4@example.com,Houston,2020-04-12
+C005,John Jones,31,john.jones5@example.com,Phoenix,2020-05-25
+C006,Jennifer Garcia,27,jennifer.garcia6@example.com,Philadelphia,2020-06-18
+C007,Michael Miller,40,michael.miller7@example.com,San Antonio,2020-07-22
+C008,Linda Davis,48,linda.davis8@example.com,San Diego,2020-08-30
+C009,William Rodriguez,36,william.rodriguez9@example.com,Dallas,2020-09-14
+C010,Elizabeth Martinez,29,elizabeth.martinez10@example.com,San Jose,2020-10-27
+C011,David Hernandez,33,david.hernandez11@example.com,Austin,2021-01-10
+C012,Barbara Lopez,55,barbara.lopez12@example.com,Jacksonville,2021-02-28
+C013,Richard Gonzalez,47,richard.gonzalez13@example.com,Fort Worth,2021-03-16
+C014,Susan Wilson,39,susan.wilson14@example.com,Columbus,2021-04-09
+C015,Joseph Anderson,41,joseph.anderson15@example.com,Charlotte,2021-05-23
+C016,Jessica Thomas,26,jessica.thomas16@example.com,San Francisco,2021-06-14
+C017,Thomas Taylor,38,thomas.taylor17@example.com,Indianapolis,2021-07-19
+C018,Sarah Moore,30,sarah.moore18@example.com,Seattle,2021-08-31
+C019,Charles Jackson,50,charles.jackson19@example.com,Denver,2021-09-11
+C020,Karen Martin,44,karen.martin20@example.com,Washington,2021-10-29
+C021,Christopher Lee,32,christopher.lee21@example.com,New York,2022-01-08
+C022,Nancy Perez,37,nancy.perez22@example.com,Los Angeles,2022-02-17
+C023,Daniel Thompson,35,daniel.thompson23@example.com,Chicago,2022-03-24
+C024,Lisa White,42,lisa.white24@example.com,Houston,2022-04-13
+C025,Matthew Harris,28,matthew.harris25@example.com,Phoenix,2022-05-28
+C026,Betty Sanchez,46,betty.sanchez26@example.com,Philadelphia,2022-06-09
+C027,Anthony Clark,40,anthony.clark27@example.com,San Antonio,2022-07-21
+C028,Margaret Ramirez,53,margaret.ramirez28@example.com,San Diego,2022-08-26
+C029,Mark Lewis,34,mark.lewis29@example.com,Dallas,2022-09-07
+C030,Sandra Robinson,31,sandra.robinson30@example.com,San Jose,2022-10-18
+C031,Donald Walker,49,donald.walker31@example.com,Austin,2023-01-12
+C032,Ashley Young,25,ashley.young32@example.com,Jacksonville,2023-02-22
+C033,Steven Allen,36,steven.allen33@example.com,Fort Worth,2023-03-30
+C034,Kimberly King,29,kimberly.king34@example.com,Columbus,2023-04-15
+C035,Paul Wright,43,paul.wright35@example.com,Charlotte,2023-05-27
+C036,Emily Scott,27,emily.scott36@example.com,San Francisco,2023-06-05
+C037,Andrew Torres,33,andrew.torres37@example.com,Indianapolis,2023-07-16
+C038,Donna Nguyen,45,donna.nguyen38@example.com,Seattle,2023-08-25
+C039,Joshua Hill,30,joshua.hill39@example.com,Denver,2023-09-08
+C040,Michelle Flores,38,michelle.flores40@example.com,Washington,2023-10-20
+C041,Kenneth Green,41,kenneth.green41@example.com,New York,2024-01-04
+C042,Carol Adams,47,carol.adams42@example.com,Los Angeles,2024-02-14
+C043,Kevin Nelson,35,kevin.nelson43@example.com,Chicago,2024-03-19
+C044,Amanda Baker,26,amanda.baker44@example.com,Houston,2024-04-28
+C045,Brian Hall,39,brian.hall45@example.com,Phoenix,2024-05-11
+C046,Dorothy Rivera,50,dorothy.rivera46@example.com,Philadelphia,2024-06-23
+C047,George Campbell,42,george.campbell47@example.com,San Antonio,2024-07-07
+C048,Melissa Mitchell,28,melissa.mitchell48@example.com,San Diego,2024-08-19
+C049,Timothy Carter,37,timothy.carter49@example.com,Dallas,2024-09-02
+C050,Debra Roberts,44,debra.roberts50@example.com,San Jose,2024-10-15

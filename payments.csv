@@ -1,0 +1,51 @@
+payment_id,order_id,payment_method,payment_status,payment_date
+PAY001,O001,Credit Card,Completed,2021-02-10
+PAY002,O002,PayPal,Completed,2021-03-15
+PAY003,O003,Bank Transfer,Completed,2021-04-21
+PAY004,O004,Apple Pay,Completed,2021-05-05
+PAY005,O005,Google Pay,Completed,2021-06-12
+PAY006,O006,Cash,Pending,2021-07-19
+PAY007,O007,Credit Card,Completed,2021-08-22
+PAY008,O008,PayPal,Completed,2021-09-30
+PAY009,O009,Bank Transfer,Completed,2021-10-15
+PAY010,O010,Apple Pay,Completed,2021-11-25
+PAY011,O011,Google Pay,Completed,2021-12-05
+PAY012,O012,Cash,Failed,2022-01-09
+PAY013,O013,Credit Card,Completed,2022-02-14
+PAY014,O014,PayPal,Completed,2022-03-19
+PAY015,O015,Bank Transfer,Completed,2022-04-28
+PAY016,O016,Apple Pay,Completed,2022-05-07
+PAY017,O017,Google Pay,Completed,2022-06-16
+PAY018,O018,Cash,Pending,2022-07-22
+PAY019,O019,Credit Card,Completed,2022-08-29
+PAY020,O020,PayPal,Completed,2022-09-10
+PAY021,O021,Bank Transfer,Completed,2022-10-19
+PAY022,O022,Apple Pay,Completed,2022-11-26
+PAY023,O023,Google Pay,Completed,2022-12-08
+PAY024,O024,Cash,Failed,2023-01-12
+PAY025,O025,Credit Card,Completed,2023-02-20
+PAY026,O026,PayPal,Completed,2023-03-28
+PAY027,O027,Bank Transfer,Completed,2023-04-07
+PAY028,O028,Apple Pay,Completed,2023-05-15
+PAY029,O029,Google Pay,Completed,2023-06-23
+PAY030,O030,Cash,Pending,2023-07-31
+PAY031,O031,Credit Card,Completed,2023-08-11
+PAY032,O032,PayPal,Completed,2023-09-19
+PAY033,O033,Bank Transfer,Completed,2023-10-28
+PAY034,O034,Apple Pay,Completed,2023-11-09
+PAY035,O035,Google Pay,Completed,2023-12-18
+PAY036,O036,Cash,Failed,2024-01-05
+PAY037,O037,Credit Card,Completed,2024-02-14
+PAY038,O038,PayPal,Completed,2024-03-22
+PAY039,O039,Bank Transfer,Completed,2024-04-09
+PAY040,O040,Apple Pay,Completed,2024-05-17
+PAY041,O041,Google Pay,Completed,2024-06-24
+PAY042,O042,Cash,Pending,2024-07-03
+PAY043,O043,Credit Card,Completed,2024-08-10
+PAY044,O044,PayPal,Completed,2024-09-18
+PAY045,O045,Bank Transfer,Completed,2024-10-06
+PAY046,O046,Apple Pay,Completed,2024-10-19
+PAY047,O047,Google Pay,Completed,2024-11-03
+PAY048,O048,Cash,Failed,2024-11-17
+PAY049,O049,Credit Card,Completed,2024-12-01
+PAY050,O050,PayPal,Completed,2024-12-15

@@ -1,0 +1,51 @@
+product_id,name,category,price,stock
+P001,Smartphone X1,Electronics,699.99,120
+P002,Laptop Pro 1,Electronics,1199.99,80
+P003,Bluetooth Headphones 1,Electronics,149.99,200
+P004,4K TV 1,Electronics,799.99,90
+P005,Smartwatch 1,Electronics,249.99,150
+P006,Vacuum Cleaner 1,Home,199.99,140
+P007,Air Purifier 1,Home,149.99,160
+P008,Coffee Maker 1,Home,89.99,180
+P009,Blender 1,Home,79.99,170
+P010,Microwave Oven 1,Home,129.99,130
+P011,Men T-Shirt 1,Fashion,19.99,500
+P012,Women Dress 1,Fashion,49.99,300
+P013,Sneakers 1,Fashion,69.99,250
+P014,Jeans 1,Fashion,39.99,400
+P015,Jacket 1,Fashion,99.99,220
+P016,Face Cream 1,Beauty,24.99,350
+P017,Shampoo 1,Beauty,12.99,400
+P018,Perfume 1,Beauty,59.99,180
+P019,Makeup Kit 1,Beauty,39.99,200
+P020,Hair Dryer 1,Beauty,29.99,210
+P021,Yoga Mat 1,Sports,29.99,300
+P022,Dumbbell Set 1,Sports,89.99,150
+P023,Tennis Racket 1,Sports,119.99,110
+P024,Football 1,Sports,24.99,260
+P025,Cycling Helmet 1,Sports,79.99,140
+P026,Building Blocks 1,Toys,39.99,320
+P027,Toy Car 1,Toys,19.99,350
+P028,Doll 1,Toys,24.99,280
+P029,Puzzle 1,Toys,14.99,360
+P030,Action Figure 1,Toys,29.99,300
+P031,Novel 1,Books,14.99,400
+P032,Cookbook 1,Books,24.99,220
+P033,Self-Help Book 1,Books,19.99,300
+P034,Science Book 1,Books,34.99,180
+P035,History Book 1,Books,29.99,210
+P036,Olive Oil 1,Grocery,9.99,500
+P037,Organic Honey 1,Grocery,12.99,420
+P038,Coffee Beans 1,Grocery,15.99,380
+P039,Green Tea 1,Grocery,11.99,360
+P040,Pasta 1,Grocery,4.99,600
+P041,Camping Tent 1,Outdoor,149.99,90
+P042,Sleeping Bag 1,Outdoor,79.99,120
+P043,Backpack 1,Outdoor,59.99,200
+P044,Hiking Boots 1,Outdoor,129.99,110
+P045,Portable Grill 1,Outdoor,99.99,100
+P046,Office Chair 1,Office,149.99,130
+P047,Desk Lamp 1,Office,39.99,240
+P048,Notebook Pack 1,Office,12.99,500
+P049,Ballpoint Pens 1,Office,9.99,700
+P050,Monitor Stand 1,Office,49.99,160
